@@ -75,3 +75,6 @@
   from = "/go/home-security"
   to = "/home-security-quote/"
   status = 302
+
+[[plugins]]
+  package = "./netlify/plugins/emg-indexnow"
