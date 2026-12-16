@@ -81,3 +81,8 @@
 
 [[plugins]]
   package = "./netlify/plugins/emg-ga4-coverage"
+
+[[redirects]]
+  from = "/sitemap.xml"
+  to = "/sitemap-index.xml"
+  status = 301
